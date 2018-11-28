@@ -2,7 +2,13 @@
 
 ### AOA Console Command
 
-> first you access the AOA javascript console.
+> first you access the AOA javascript console. and must active own delegate!
+
+So, try this 
+
+```
+personal.activateDelegate(aoa.accounts[0], ‘’)
+```
 
 ### 1. aoa.
 ```
